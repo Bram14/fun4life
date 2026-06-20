@@ -189,22 +189,22 @@ export const GameMagnitude = ({ navigate, lang = "id" }) => {
       link: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Nadiem_Minister.jpg/500px-Nadiem_Minister.jpg"
     },
     {
-      name: "Greysia Polii",
-      role: lang === "id" ? "Atlet Legendaris" : "Legendary Athlete",
+      name: "Gibran Rakabuming",
+      role: lang === "id" ? "Wakil Presiden RI & Pengusaha" : "Vice President & Entrepreneur",
       desc: lang === "id"
-        ? "Bangkit dari cedera parah hingga berhasil merebut Emas Olimpiade Tokyo."
-        : "Recovered from severe injuries to win the Tokyo Olympic Gold Medal.",
+        ? "Mengawali karir sebagai pengusaha kuliner sukses, menjadi Walikota Surakarta, hingga terpilih sebagai Wakil Presiden RI termuda."
+        : "Started as a culinary entrepreneur, served as Mayor of Surakarta, and became the youngest Vice President of RI.",
       story: lang === "id"
-        ? "Greysia Polii lahir di Jakarta pada 11 Agustus 1987. Beliau adalah mantan atlet bulu tangkis ganda putri andalan Indonesia. Puncak karirnya dicapai ketika ia bersama rekannya, Apriyani Rahayu, berhasil mempersembahkan Medali Emas pertama untuk ganda putri Indonesia di Olimpiade Tokyo 2020.\n\nPerjalanan Greysia dipenuhi rintangan berat, mulai dari cedera ligamen parah, kehilangan sang kakak yang melatihnya, hingga didiskualifikasi di Olimpiade London 2012. Alih-alih menyerah, ia bangkit dari keterpurukan dan terus berlatih hingga meraih emas di usia 33 tahun. Kisahnya adalah contoh nyata dari daya juang (grit), kesabaran, dan efikasi diri yang luar biasa."
-        : "Greysia Polii was born in Jakarta on August 11, 1987. She is a former star women's doubles badminton player for Indonesia. The peak of her career was achieved when she and her partner, Apriyani Rahayu, won the first Gold Medal for Indonesian women's doubles at the Tokyo 2020 Olympics.\n\nGreysia's journey was filled with heavy obstacles, from severe ligament injuries, losing her brother who coached her, to being disqualified at the London 2012 Olympics. Instead of giving up, she rose from adversity and kept training until winning gold at the age of 33. Her story is a real example of grit, patience, and incredible self-efficacy.",
-      avatar: "GP",
+        ? "Gibran Rakabuming Raka lahir di Surakarta pada 1 Oktober 1987. Beliau adalah Wakil Presiden Republik Indonesia ke-14 yang dilantik pada 20 Oktober 2024. Gibran meniti karir awalnya dari bawah sebagai wirausahawan mandiri yang sukses mendirikan bisnis katering dan martabak (Markobar) tanpa bergantung pada nama besar ayahnya, Joko Widodo.\n\nMemasuki dunia pelayanan publik, Gibran terpilih menjadi Walikota Surakarta pada tahun 2021, di mana ia membawa inovasi digitalisasi daerah dan pertumbuhan ekonomi kota yang pesat. Sikapnya yang tenang dan tekadnya yang kuat membawanya mencetak sejarah sebagai Wakil Presiden termuda dalam sejarah Indonesia. Kisah perjuangannya mengajarkan pentingnya kemandirian, efikasi diri, dan kesiapan mental menghadapi tanggung jawab besar di usia muda."
+        : "Gibran Rakabuming Raka was born in Surakarta on October 1, 1987. He is the 14th Vice President of the Republic of Indonesia, inaugurated on October 20, 2024. Gibran built his early career from scratch as an independent entrepreneur, successfully founding catering and food businesses (Markobar) without relying on the name of his father, Joko Widodo.\n\nEntering public service, Gibran was elected as the Mayor of Surakarta in 2021, bringing digital innovation and rapid economic growth to the city. His calm demeanor and strong resolve led him to make history as the youngest Vice President in Indonesian history. His journey teaches the values of independence, self-efficacy, and mental readiness to take on major responsibilities at a young age.",
+      avatar: "GR",
       bg: "bg-rose-50",
       border: "border-rose-200 hover:border-rose-400",
       badgeColor: "bg-rose-100 text-rose-700 border-rose-200",
       btnColor: "bg-rose-50 text-rose-600 hover:bg-rose-500 hover:text-white border-rose-100",
-      avatarBg: "fff1f2",
-      avatarColor: "be123c",
-      link: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Yonex_IFB_2013_-_Eightfinal_-_Ma_Jin_-_Zhong_Qianxin_%E2%80%94_Nitya_Krishinda_Maheswari_-_Greysia_Polii_01_%28cropped%29.jpg/500px-Yonex_IFB_2013_-_Eightfinal_-_Ma_Jin_-_Zhong_Qianxin_%E2%80%94_Nitya_Krishinda_Maheswari_-_Greysia_Polii_01_%28cropped%29.jpg"
+      avatarBg: "ffe4e6",
+      avatarColor: "9f1239",
+      link: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Gibran_Rakabuming_2024_official_portrait.jpg/500px-Gibran_Rakabuming_2024_official_portrait.jpg"
     },
     {
       name: "Merry Riana",
