@@ -45,22 +45,22 @@ export const GameMagnitude = ({ navigate, lang = "id" }) => {
       link: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Prabowo_Subianto_2024_official_portrait.jpg/500px-Prabowo_Subianto_2024_official_portrait.jpg"
     },
     {
-      name: "R.A. Kartini",
-      role: lang === "id" ? "Pahlawan Emansipasi" : "Emancipation Hero",
+      name: "Anies Baswedan",
+      role: lang === "id" ? "Teknokrat & Pemimpin" : "Technocrat & Leader",
       desc: lang === "id"
-        ? "Memperjuangkan kesetaraan hak dan pendidikan perempuan Indonesia."
-        : "Fought for equal rights and education for Indonesian women.",
+        ? "Menggagas program Indonesia Mengajar dan menjabat sebagai Gubernur DKI Jakarta."
+        : "Initiated the Indonesia Mengajar program and served as the Governor of Jakarta.",
       story: lang === "id"
-        ? "Raden Adjeng Kartini lahir di Jepara pada 21 April 1879. Beliau adalah salah satu pahlawan nasional Indonesia yang memelopori emansipasi dan hak-hak kaum perempuan. Melalui surat-suratnya yang dikumpulkan dalam buku 'Habis Gelap Terbitlah Terang', Kartini menyuarakan pemikirannya yang maju menentang tradisi feodal yang membelenggu kebebasan perempuan kala itu.\n\nKartini mendirikan sekolah perempuan pertama di bawah naungan ayahnya untuk mengajarkan membaca, menulis, dan keterampilan praktis. Keberaniannya mendobrak batasan adat demi memberikan hak pendidikan bagi perempuan Indonesia menjadikannya simbol kekuatan pikiran dan emansipasi gender yang tak lekang oleh waktu."
-        : "Raden Adjeng Kartini was born in Jepara on April 21, 1879. She is one of Indonesia's national heroes who pioneered emancipation and women's rights. Through her letters collected in the book 'Habis Gelap Terbitlah Terang' (Out of Darkness to Light), Kartini voiced her progressive thoughts against the feudal traditions that bound women's freedom at that time.\n\nKartini established the first school for girls under her father's guidance to teach reading, writing, and practical skills. Her courage in breaking traditional boundaries to provide educational rights for Indonesian women makes her an enduring symbol of mental strength and gender emancipation.",
-      avatar: "RK",
-      bg: "bg-pink-50",
-      border: "border-pink-200 hover:border-pink-400",
-      badgeColor: "bg-pink-100 text-pink-700 border-pink-200",
-      btnColor: "bg-pink-50 text-pink-600 hover:bg-pink-500 hover:text-white border-pink-100",
-      avatarBg: "fce7f3",
-      avatarColor: "9d174d",
-      link: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/COLLECTIE_TROPENMUSEUM_Portret_van_Raden_Ajeng_Kartini_TMnr_10018776.jpg/500px-COLLECTIE_TROPENMUSEUM_Portret_van_Raden_Ajeng_Kartini_TMnr_10018776.jpg"
+        ? "H. Anies Rasyid Baswedan, S.E., M.P.P., Ph.D. lahir di Kuningan pada 7 Mei 1969. Beliau adalah seorang akademisi, aktivis sosial, dan politisi terkemuka Indonesia. Beliau pernah menjabat sebagai Rektor Universitas Paramadina, Menteri Pendidikan dan Kebudayaan RI, serta Gubernur DKI Jakarta periode 2017–2022.\n\nSalah satu kontribusi sosialnya yang paling terkenal adalah mendirikan 'Indonesia Mengajar', gerakan yang mengirimkan sarjana-sarjana terbaik ke pelosok negeri untuk mengajar anak-anak. Perjalanan karirnya menunjukkan dedikasi tinggi pada dunia pendidikan dan kepemimpinan publik. Kisahnya menginspirasi pentingnya keyakinan diri (self-efficacy) dan keberanian mengambil inisiatif (Magnitude) untuk membawa perubahan positif bagi masyarakat luas."
+        : "H. Anies Rasyid Baswedan, Ph.D. was born in Kuningan on May 7, 1969. He is a prominent Indonesian academic, social activist, and politician. He served as the Rector of Paramadina University, Minister of Education and Culture, and Governor of Jakarta (2017–2022).\n\nOne of his most famous social contributions is founding 'Indonesia Mengajar' (Indonesia Teaches), a movement that sends top university graduates to remote areas of the country to teach. His career path shows a high dedication to education and public leadership. His story inspires the importance of self-efficacy and the courage to take initiatives (Magnitude) to bring positive changes to society.",
+      avatar: "AB",
+      bg: "bg-teal-50",
+      border: "border-teal-200 hover:border-teal-400",
+      badgeColor: "bg-teal-100 text-teal-700 border-teal-200",
+      btnColor: "bg-teal-50 text-teal-600 hover:bg-teal-500 hover:text-white border-teal-100",
+      avatarBg: "ccfbf1",
+      avatarColor: "0f766e",
+      link: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Anies_Baswedan%2C_Candidate_for_Indonesia%27s_President_in_2024.jpg/500px-Anies_Baswedan%2C_Candidate_for_Indonesia%27s_President_in_2024.jpg"
     },
     {
       name: "B.J. Habibie",
