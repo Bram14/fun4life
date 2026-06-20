@@ -1,0 +1,330 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Base Settings with Game-like Background */
+body {
+  font-family: "Patrick Hand", cursive;
+  font-size: 18px;
+  background-color: #f3e8ff;
+  background-image: 
+    radial-gradient(#c084fc 1.5px, transparent 1.5px),
+    linear-gradient(135deg, #f5f3ff 0%, #fae8ff 50%, #e0f2fe 100%);
+  background-size: 24px 24px, 100% 100%;
+  background-repeat: repeat, no-repeat;
+  background-attachment: scroll, fixed;
+  -webkit-tap-highlight-color: transparent;
+  overflow-x: hidden;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+  background: #9b87f5;
+  border-radius: 5px;
+  border: 2px solid #f1f1f1;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #7c3aed;
+}
+
+.glass-nav {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 2px solid rgba(155, 135, 245, 0.2);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+}
+
+.game-card {
+  transition: all 0.1s cubic-bezier(0.4, 0, 0.2, 1);
+  border-bottom-width: 6px;
+}
+.game-card:active {
+  transform: translateY(4px);
+  border-bottom-width: 0px;
+  margin-top: 4px;
+  box-shadow: none;
+}
+
+.fade-in {
+  animation: fadeIn 0.5s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+.animate-float-delayed {
+  animation: float 7s ease-in-out infinite 1s;
+}
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-20px) rotate(5deg);
+  }
+}
+
+.animate-pulse-slow {
+  animation: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.8;
+    transform: scale(0.95);
+  }
+}
+
+.animate-wave {
+  animation: wave 2.5s infinite;
+}
+@keyframes wave {
+  0% {
+    transform: rotate(0deg);
+  }
+  10% {
+    transform: rotate(14deg);
+  }
+  20% {
+    transform: rotate(-8deg);
+  }
+  30% {
+    transform: rotate(14deg);
+  }
+  40% {
+    transform: rotate(-4deg);
+  }
+  50% {
+    transform: rotate(10deg);
+  }
+  60% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+.typing-cursor::after {
+  content: "|";
+  display: inline-block;
+  animation: blink 1s step-end infinite;
+  color: #9b87f5;
+}
+@keyframes blink {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+}
+
+.shape-blob {
+  position: absolute;
+  filter: blur(50px);
+  z-index: -2;
+  opacity: 0.4;
+  animation: float 10s infinite alternate;
+}
+
+.animation-delay-2000 {
+  animation-delay: 2s;
+}
+.animation-delay-4000 {
+  animation-delay: 4s;
+}
+
+/* ==========================================
+   Dark Mode Styles & Overrides
+   ========================================== */
+html.dark body {
+  background-color: #0c081e;
+  background-image: 
+    radial-gradient(rgba(155, 135, 245, 0.2) 1.5px, transparent 1.5px),
+    linear-gradient(135deg, #090514 0%, #120b29 50%, #081220 100%);
+  color: #cbd5e1;
+}
+
+html.dark .text-dark {
+  color: #f8fafc !important;
+}
+
+html.dark .text-slate-800 {
+  color: #f1f5f9 !important;
+}
+
+html.dark .text-slate-700 {
+  color: #cbd5e1 !important;
+}
+
+html.dark .text-slate-600 {
+  color: #94a3b8 !important;
+}
+
+html.dark .text-slate-500 {
+  color: #64748b !important;
+}
+
+html.dark .bg-white {
+  background-color: rgba(30, 27, 75, 0.85) !important;
+  border-color: rgba(155, 135, 245, 0.2) !important;
+}
+
+html.dark .bg-white\/80 {
+  background-color: rgba(30, 27, 75, 0.8) !important;
+  border-color: rgba(155, 135, 245, 0.25) !important;
+}
+
+html.dark .bg-white\/90 {
+  background-color: rgba(30, 27, 75, 0.9) !important;
+  border-color: rgba(155, 135, 245, 0.25) !important;
+}
+
+html.dark .bg-white\/60 {
+  background-color: rgba(30, 27, 75, 0.65) !important;
+  border-color: rgba(155, 135, 245, 0.2) !important;
+}
+
+html.dark .bg-slate-50 {
+  background-color: rgba(15, 12, 40, 0.5) !important;
+  border-color: rgba(155, 135, 245, 0.15) !important;
+}
+
+html.dark .bg-slate-50\/50 {
+  background-color: rgba(15, 12, 40, 0.3) !important;
+  border-color: rgba(155, 135, 245, 0.15) !important;
+}
+
+html.dark .border-slate-100,
+html.dark .border-slate-200,
+html.dark .border-slate-200\/50 {
+  border-color: rgba(155, 135, 245, 0.15) !important;
+}
+
+html.dark .glass-nav {
+  background: rgba(15, 10, 30, 0.85);
+  border-bottom: 2px solid rgba(155, 135, 245, 0.3);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.25);
+}
+
+html.dark input,
+html.dark select,
+html.dark textarea {
+  background-color: rgba(15, 12, 40, 0.6) !important;
+  border-color: rgba(155, 135, 245, 0.3) !important;
+  color: #f1f5f9 !important;
+}
+
+html.dark .w-full.bg-\[\#fdfbf7\] {
+  background-color: rgba(20, 16, 50, 0.6) !important;
+  border-color: rgba(155, 135, 245, 0.2) !important;
+}
+
+/* Card details character game cards override */
+html.dark .bg-emerald-50,
+html.dark .bg-pink-50,
+html.dark .bg-blue-50,
+html.dark .bg-cyan-50,
+html.dark .bg-amber-50,
+html.dark .bg-violet-50,
+html.dark .bg-orange-50,
+html.dark .bg-lime-50,
+html.dark .bg-indigo-50,
+html.dark .bg-rose-50,
+html.dark .bg-red-50,
+html.dark .bg-purple-50,
+html.dark .bg-teal-50,
+html.dark .bg-sky-50,
+html.dark .bg-yellow-50 {
+  background-color: rgba(20, 16, 50, 0.5) !important;
+  border-color: rgba(155, 135, 245, 0.2) !important;
+}
+
+html.dark .border-emerald-200,
+html.dark .border-pink-200,
+html.dark .border-blue-200,
+html.dark .border-cyan-200,
+html.dark .border-amber-200,
+html.dark .border-violet-200,
+html.dark .border-orange-200,
+html.dark .border-lime-200,
+html.dark .border-indigo-200,
+html.dark .border-rose-200,
+html.dark .border-red-200,
+html.dark .border-purple-200,
+html.dark .border-teal-200,
+html.dark .border-sky-200,
+html.dark .border-yellow-200 {
+  border-color: rgba(155, 135, 245, 0.2) !important;
+}
+
+/* Floating shape blobs opacity in dark mode */
+html.dark .shape-blob {
+  opacity: 0.15 !important;
+}
+
+/* SVG Line in KepercayaanDiri.jsx */
+html.dark svg path[stroke="#ffffff"] {
+  stroke: #1e1b4b !important;
+  opacity: 0.4 !important;
+}
+
+/* Waving hand 3D animation */
+.animate-wave-3d {
+  animation: wave3d 2s ease-in-out infinite;
+  transform-origin: 75% 85%;
+  display: inline-block;
+  perspective: 1000px;
+}
+
+@keyframes wave3d {
+  0%, 100% {
+    transform: rotate3d(0, 0, 0, 0deg) translate3d(0, 0, 0);
+  }
+  15% {
+    transform: rotate3d(0, 1, 0.5, -25deg) rotate3d(1, 0, 0, 15deg) translate3d(-2px, -3px, 12px);
+  }
+  30% {
+    transform: rotate3d(0, 1, 0.5, 20deg) rotate3d(1, 0, 0, -15deg) translate3d(3px, -1px, -12px);
+  }
+  45% {
+    transform: rotate3d(0, 1, 0.5, -18deg) rotate3d(1, 0, 0, 10deg) translate3d(-1px, -2px, 8px);
+  }
+  60% {
+    transform: rotate3d(0, 1, 0.5, 14deg) rotate3d(1, 0, 0, -10deg) translate3d(2px, -1px, -8px);
+  }
+  75% {
+    transform: rotate3d(0, 1, 0.5, -8deg) rotate3d(1, 0, 0, 5deg) translate3d(0px, -1px, 4px);
+  }
+  90% {
+    transform: rotate3d(0, 1, 0.5, 3deg) rotate3d(1, 0, 0, -3deg) translate3d(0px, 0px, -2px);
+  }
+}
